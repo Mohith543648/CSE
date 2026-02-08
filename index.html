@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSE-4C Attendance</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>CSE-4C Attendance</h2>
+<label>Date:</label>
+<input type="date" id="attendanceDate" onchange="loadAttendanceByDate()">
+
+<br><br>
+
+<label>Hour:</label>
+<input type="text" id="classHour" placeholder="Enter hour">
+
+<h3>Mark Attendance by Roll Number</h3>
+<div id="rollContainer"></div>
+
+<p id="totalStudents"></p>
+
+<table id="studentTable">
+    <tr>
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>Status</th>
+    </tr>
+</table>
+
+<br>
+
+<button onclick="showAbsentees()">Generate Absentees</button>
+<button onclick="copyAbsentees()">Copy List</button>
+
+<h3>Absentees</h3>
+<ul id="absentList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>

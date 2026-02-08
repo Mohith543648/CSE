@@ -1,0 +1,54 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+    background: #f4f6f8;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #007BFF;
+    color: white;
+}
+#rollContainer {
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+    gap: 3px;
+}
+
+.rollBtn {
+    margin: 0;
+    width: 65px;
+    height: 38px;
+    font-size: 14px;
+    
+}
+
+
+
+
+tr:hover {
+    cursor: pointer;
+}
+.mainLayout {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.rollSection {
+    width: 40%;
+}
+
+.tableSection {
+    width: 60%;
+}
